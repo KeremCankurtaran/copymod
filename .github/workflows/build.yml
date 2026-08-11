@@ -13,8 +13,9 @@ jobs:
         with:
           gradle-version: '8.8'
       - run: gradle build
+        working-directory: itemcopy-mod
       - uses: actions/upload-artifact@v4
         with:
           name: itemcopy-mod
-          path: build/libs/itemcopy-mod-*.jar
+          path: itemcopy-mod/build/libs/itemcopy-mod-*.jar
           if-no-files-found: error
